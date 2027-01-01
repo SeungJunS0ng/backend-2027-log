@@ -6,8 +6,8 @@
   [![GitHub](https://img.shields.io/badge/GitHub-SeungJunS0ng-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeungJunS0ng)
 
   <p>
-    2027년부터 백준 문제 풀이랑 백엔드 공부 메모를 모아 두는 저장소입니다.<br />
-    면접 준비하면서 정리한 개념이나 작업하다 막혔던 것들을 그때그때 기록합니다.
+    2027년부터 백준 문제 풀이랑 백엔드 공부 메모를 모아 두는 저장소<br />
+    면접 준비하면서 정리한 개념이나 작업하다 막혔던 것들을 그때그때 기록
   </p>
 </div>
 
