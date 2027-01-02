@@ -26,3 +26,4 @@
 | :---: | :---: | :--- | :--- |
 | 2027-01-01 | `BOJ` | 백준 10871 - X보다 작은 수 | [코드](./algorithm/boj/10871/Main.java) · [메모](./algorithm/boj/10871/README.md) |
 | 2027-01-01 | `Note` | 플리플리 마켓 수정 락 비교 정리 | [기록 보기](./notes/2027-01-01-fleaflea-lock-note.md) |
+| 2027-01-02 | `BOJ` | 백준 1000 - A+B | [코드](./algorithm/boj/1000/Main.java) · [메모](./algorithm/boj/1000/README.md) |
